@@ -1,0 +1,7 @@
+[Unit]
+Description=Unified CLI Security Operations Suite Sweep
+
+[Service]
+Type=oneshot
+ExecStart=%h/sec-suite/sec_suite.sh --all
+SuccessExitStatus=0 1
